@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Instagram Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="nav-left">
+            <h1 class="logo">Instagram</h1>
+        </div>
+
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search"
+            >
+        </div>
+
+        <div class="nav-right">
+
+            <a href="#" class="nav-icon active">
+                <i class="fa-solid fa-house"></i>
+            </a>
+
+            <a href="#" class="nav-icon">
+                <i class="fa-regular fa-compass"></i>
+            </a>
+
+            <a href="#" class="nav-icon">
+                <i class="fa-solid fa-film"></i>
+            </a>
+
+            <a href="#" class="nav-icon">
+                <i class="fa-regular fa-paper-plane"></i>
+            </a>
+
+            <a href="#" class="nav-icon">
+                <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <button id="themeBtn" class="theme-btn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <img
+                src="https://i.pravatar.cc/150?img=12"
+                alt="Profile"
+                class="nav-profile"
+            >
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="container">
+
+        <!-- ================= FEED ================= -->
+
+        <section class="feed">
+
+            <!-- STORIES -->
+
+            <div class="stories">
+
+                <div class="story">
+                    <div class="story-image">
+                        <img src="https://i.pravatar.cc/150?img=12">
+                    </div>
+                    <p>Your story</p>
+                </div>
+
+                <div class="story">
+                    <div class="story-image">
+                        <img src="https://i.pravatar.cc/150?img=5">
+                    </div>
+                    <p>alex</p>
+                </div>
+
+                <div class="story">
+                    <div class="story-image">
+                        <img src="https://i.pravatar.cc/150?img=9">
+                    </div>
+                    <p>john</p>
+                </div>
+
+                <div class="story">
+                    <div class="story-image">
+                        <img src="https://i.pravatar.cc/150?img=16">
+                    </div>
+                    <p>sarah</p>
+                </div>
+
+                <div class="story">
+                    <div class="story-image">
+                        <img src="https://i.pravatar.cc/150?img=20">
+                    </div>
+                    <p>mike</p>
+                </div>
+
+                <div class="story">
+                    <div class="story-image">
+                        <img src="https://i.pravatar.cc/150?img=25">
+                    </div>
+                    <p>emma</p>
+                </div>
+
+                <div class="story">
+                    <div class="story-image">
+                        <img src="https://i.pravatar.cc/150?img=32">
+                    </div>
+                    <p>david</p>
+                </div>
+
+            </div>
+
+
+            <!-- ================= POST 1 ================= -->
+
+            <article class="post">
+
+                <div class="post-header">
+
+                    <div class="user-info">
+
+                        <img
+                            src="https://i.pravatar.cc/150?img=5"
+                            alt="Alex"
+                            class="post-avatar"
+                        >
+
+                        <div>
+                            <h3>alex_walker</h3>
+                            <span>New York, USA</span>
+                        </div>
+
+                    </div>
+
+                    <button class="more-btn">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+
+                </div>
+
+
+                <img
+                    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80"
+                    alt="Mountain"
+                    class="post-image"
+                >
+
+
+                <div class="post-actions">
+
+                    <div class="action-left">
+
+                        <button class="like-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <button class="comment-btn">
+                            <i class="fa-regular fa-comment"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </button>
+
+                    </div>
+
+                    <button class="save-btn">
+                        <i class="fa-regular fa-bookmark"></i>
+                    </button>
+
+                </div>
+
+
+                <div class="post-content">
+
+                    <p class="likes">
+                        <strong>1,284 likes</strong>
+                    </p>
+
+                    <p>
+                        <strong>alex_walker</strong>
+                        Exploring the beauty of nature. 🌄
+                    </p>
+
+                    <p class="view-comments">
+                        View all 42 comments
+                    </p>
+
+                    <p class="time">
+                        2 HOURS AGO
+                    </p>
+
+                </div>
+
+
+                <div class="comment-input">
+
+                    <i class="fa-regular fa-face-smile"></i>
+
+                    <input
+                        type="text"
+                        placeholder="Add a comment..."
+                    >
+
+                    <button>Post</button>
+
+                </div>
+
+            </article>
+
+
+            <!-- ================= POST 2 ================= -->
+
+            <article class="post">
+
+                <div class="post-header">
+
+                    <div class="user-info">
+
+                        <img
+                            src="https://i.pravatar.cc/150?img=9"
+                            alt="John"
+                            class="post-avatar"
+                        >
+
+                        <div>
+                            <h3>john_smith</h3>
+                            <span>Paris, France</span>
+                        </div>
+
+                    </div>
+
+                    <button class="more-btn">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+
+                </div>
+
+
+                <img
+                    src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=80"
+                    alt="Paris"
+                    class="post-image"
+                >
+
+
+                <div class="post-actions">
+
+                    <div class="action-left">
+
+                        <button class="like-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <button class="comment-btn">
+                            <i class="fa-regular fa-comment"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </button>
+
+                    </div>
+
+                    <button class="save-btn">
+                        <i class="fa-regular fa-bookmark"></i>
+                    </button>
+
+                </div>
+
+
+                <div class="post-content">
+
+                    <p class="likes">
+                        <strong>2,541 likes</strong>
+                    </p>
+
+                    <p>
+                        <strong>john_smith</strong>
+                        Paris is always a good idea. ❤️
+                    </p>
+
+                    <p class="view-comments">
+                        View all 87 comments
+                    </p>
+
+                    <p class="time">
+                        5 HOURS AGO
+                    </p>
+
+                </div>
+
+
+                <div class="comment-input">
+
+                    <i class="fa-regular fa-face-smile"></i>
+
+                    <input
+                        type="text"
+                        placeholder="Add a comment..."
+                    >
+
+                    <button>Post</button>
+
+                </div>
+
+            </article>
+
+
+            <!-- ================= POST 3 ================= -->
+
+            <article class="post">
+
+                <div class="post-header">
+
+                    <div class="user-info">
+
+                        <img
+                            src="https://i.pravatar.cc/150?img=16"
+                            alt="Sarah"
+                            class="post-avatar"
+                        >
+
+                        <div>
+                            <h3>sarah_jones</h3>
+                            <span>London, UK</span>
+                        </div>
+
+                    </div>
+
+                    <button class="more-btn">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+
+                </div>
+
+
+                <img
+                    src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=80"
+                    alt="Workspace"
+                    class="post-image"
+                >
+
+
+                <div class="post-actions">
+
+                    <div class="action-left">
+
+                        <button class="like-btn">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <button class="comment-btn">
+                            <i class="fa-regular fa-comment"></i>
+                        </button>
+
+                        <button>
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </button>
+
+                    </div>
+
+                    <button class="save-btn">
+                        <i class="fa-regular fa-bookmark"></i>
+                    </button>
+
+                </div>
+
+
+                <div class="post-content">
+
+                    <p class="likes">
+                        <strong>973 likes</strong>
+                    </p>
+
+                    <p>
+                        <strong>sarah_jones</strong>
+                        Working hard and enjoying the process. 💻
+                    </p>
+
+                    <p class="view-comments">
+                        View all 23 comments
+                    </p>
+
+                    <p class="time">
+                        8 HOURS AGO
+                    </p>
+
+                </div>
+
+
+                <div class="comment-input">
+
+                    <i class="fa-regular fa-face-smile"></i>
+
+                    <input
+                        type="text"
+                        placeholder="Add a comment..."
+                    >
+
+                    <button>Post</button>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div class="profile-section">
+
+                <img
+                    src="https://i.pravatar.cc/150?img=12"
+                    class="sidebar-profile"
+                >
+
+                <div>
+                    <strong>shishir_thapa</strong>
+                    <p>Shishir Thapa</p>
+                </div>
+
+                <button class="switch-btn">
+                    Switch
+                </button>
+
+            </div>
+
+
+            <div class="suggestion-header">
+
+                <strong>Suggested for you</strong>
+
+                <button>See All</button>
+
+            </div>
+
+
+            <div class="suggestion">
+
+                <img src="https://i.pravatar.cc/150?img=25">
+
+                <div>
+                    <strong>emma_wilson</strong>
+                    <p>Followed by alex_walker</p>
+                </div>
+
+                <button>Follow</button>
+
+            </div>
+
+
+            <div class="suggestion">
+
+                <img src="https://i.pravatar.cc/150?img=32">
+
+                <div>
+                    <strong>david_brown</strong>
+                    <p>New to Instagram</p>
+                </div>
+
+                <button>Follow</button>
+
+            </div>
+
+
+            <div class="suggestion">
+
+                <img src="https://i.pravatar.cc/150?img=45">
+
+                <div>
+                    <strong>olivia</strong>
+                    <p>Followed by john_smith</p>
+                </div>
+
+                <button>Follow</button>
+
+            </div>
+
+
+            <footer>
+
+                <p>
+                    About · Help · Press · API · Jobs · Privacy
+                </p>
+
+                <p>
+                    Terms · Locations · Language · Meta Verified
+                </p>
+
+                <p>
+                    © 2026 INSTAGRAM CLONE
+                </p>
+
+            </footer>
+
+        </aside>
+
+    </main>
+
+
+    <!-- ================= MOBILE NAVIGATION ================= -->
+
+    <nav class="mobile-nav">
+
+        <a href="#">
+            <i class="fa-solid fa-house"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-regular fa-square-plus"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-regular fa-heart"></i>
+        </a>
+
+        <a href="#">
+            <img
+                src="https://i.pravatar.cc/150?img=12"
+                alt="Profile"
+            >
+        </a>
+
+    </nav>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

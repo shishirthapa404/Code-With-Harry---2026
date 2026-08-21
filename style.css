@@ -1,0 +1,684 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fafafa;
+    color: #262626;
+    transition: 0.3s;
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    height: 60px;
+    border-bottom: 1px solid #dbdbdb;
+    background: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 30px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: cursive;
+    font-size: 26px;
+}
+
+.search-box {
+    width: 270px;
+    height: 36px;
+
+    background: #efefef;
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 15px;
+
+    gap: 10px;
+}
+
+.search-box i {
+    color: #737373;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+
+    width: 100%;
+    font-size: 14px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-icon {
+    font-size: 22px;
+}
+
+.nav-icon:hover {
+    opacity: 0.6;
+}
+
+.theme-btn {
+    font-size: 18px;
+}
+
+.nav-profile {
+    width: 30px;
+    height: 30px;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+
+    display: grid;
+    grid-template-columns: 630px 320px;
+
+    gap: 40px;
+}
+
+
+/* =========================
+   STORIES
+========================= */
+
+.stories {
+    background: white;
+
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+
+    padding: 16px;
+
+    display: flex;
+    gap: 20px;
+
+    overflow-x: auto;
+}
+
+.stories::-webkit-scrollbar {
+    display: none;
+}
+
+.story {
+    min-width: 66px;
+    text-align: center;
+}
+
+.story-image {
+    width: 66px;
+    height: 66px;
+
+    padding: 3px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        45deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf,
+        #4f5bd5
+    );
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 3px solid white;
+}
+
+.story p {
+    margin-top: 5px;
+
+    font-size: 12px;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+/* =========================
+   POST
+========================= */
+
+.post {
+    background: white;
+
+    border: 1px solid #dbdbdb;
+
+    border-radius: 8px;
+
+    margin-top: 20px;
+
+    overflow: hidden;
+}
+
+.post-header {
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px 15px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.post-avatar {
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+.user-info h3 {
+    font-size: 14px;
+}
+
+.user-info span {
+    font-size: 12px;
+    color: #737373;
+}
+
+.more-btn {
+    font-size: 18px;
+}
+
+.post-image {
+    width: 100%;
+
+    aspect-ratio: 1 / 1;
+
+    object-fit: cover;
+}
+
+
+/* =========================
+   POST ACTIONS
+========================= */
+
+.post-actions {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 15px 5px;
+}
+
+.action-left {
+    display: flex;
+    gap: 18px;
+}
+
+.post-actions button {
+    font-size: 24px;
+}
+
+.like-btn.liked {
+    color: #ed4956;
+}
+
+.like-btn.liked i {
+    font-weight: 900;
+}
+
+.save-btn.saved {
+    color: black;
+}
+
+.save-btn.saved i {
+    font-weight: 900;
+}
+
+
+/* =========================
+   POST CONTENT
+========================= */
+
+.post-content {
+    padding: 5px 15px 10px;
+
+    font-size: 14px;
+}
+
+.likes {
+    margin-bottom: 8px;
+}
+
+.post-content p {
+    margin-bottom: 8px;
+}
+
+.view-comments {
+    color: #737373;
+
+    cursor: pointer;
+}
+
+.time {
+    font-size: 10px;
+    color: #737373;
+
+    letter-spacing: 0.3px;
+}
+
+
+/* =========================
+   COMMENTS
+========================= */
+
+.comment-input {
+    border-top: 1px solid #efefef;
+
+    min-height: 45px;
+
+    padding: 10px 15px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+.comment-input i {
+    font-size: 20px;
+}
+
+.comment-input input {
+    flex: 1;
+
+    border: none;
+    outline: none;
+
+    font-size: 14px;
+}
+
+.comment-input button {
+    color: #0095f6;
+
+    font-weight: bold;
+}
+
+.comment-input button:hover {
+    color: #00376b;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    padding-top: 10px;
+}
+
+.profile-section {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 25px;
+}
+
+.sidebar-profile {
+    width: 56px;
+    height: 56px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+.profile-section div {
+    flex: 1;
+}
+
+.profile-section p {
+    color: #737373;
+
+    font-size: 13px;
+
+    margin-top: 3px;
+}
+
+.switch-btn {
+    color: #0095f6;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   SUGGESTIONS
+========================= */
+
+.suggestion-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 15px;
+}
+
+.suggestion-header strong {
+    color: #737373;
+}
+
+.suggestion-header button {
+    font-weight: bold;
+}
+
+.suggestion {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 15px;
+}
+
+.suggestion img {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+.suggestion div {
+    flex: 1;
+}
+
+.suggestion strong {
+    font-size: 13px;
+}
+
+.suggestion p {
+    color: #737373;
+
+    font-size: 11px;
+
+    margin-top: 4px;
+}
+
+.suggestion button {
+    color: #0095f6;
+
+    font-size: 12px;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    margin-top: 30px;
+
+    color: #c7c7c7;
+
+    font-size: 11px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   MOBILE NAV
+========================= */
+
+.mobile-nav {
+    display: none;
+}
+
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark {
+    background: #000;
+    color: #f5f5f5;
+}
+
+body.dark .navbar,
+body.dark .stories,
+body.dark .post {
+    background: #000;
+
+    border-color: #262626;
+}
+
+body.dark .search-box {
+    background: #262626;
+}
+
+body.dark .search-box input {
+    color: white;
+}
+
+body.dark .comment-input {
+    border-color: #262626;
+}
+
+body.dark .comment-input input {
+    background: transparent;
+    color: white;
+}
+
+body.dark .view-comments,
+body.dark .user-info span,
+body.dark .post-content .time,
+body.dark .suggestion-header strong,
+body.dark .suggestion p {
+    color: #a8a8a8;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 950px) {
+
+    .container {
+        grid-template-columns: minmax(0, 630px);
+
+        justify-content: center;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 0 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .search-box {
+        display: none;
+    }
+
+    .nav-right {
+        gap: 15px;
+    }
+
+    .nav-right .nav-icon:nth-child(2),
+    .nav-right .nav-icon:nth-child(3),
+    .nav-right .nav-icon:nth-child(4) {
+        display: none;
+    }
+
+    .container {
+        display: block;
+
+        margin: 0;
+    }
+
+    .stories {
+        border-radius: 0;
+
+        border-left: none;
+        border-right: none;
+    }
+
+    .post {
+        border-radius: 0;
+
+        border-left: none;
+        border-right: none;
+    }
+
+    .mobile-nav {
+        position: fixed;
+
+        bottom: 0;
+        left: 0;
+
+        width: 100%;
+        height: 55px;
+
+        background: white;
+
+        border-top: 1px solid #dbdbdb;
+
+        display: flex;
+
+        justify-content: space-around;
+        align-items: center;
+
+        z-index: 1000;
+    }
+
+    .mobile-nav a {
+        font-size: 22px;
+    }
+
+    .mobile-nav img {
+        width: 25px;
+        height: 25px;
+
+        border-radius: 50%;
+    }
+
+    body.dark .mobile-nav {
+        background: #000;
+        border-color: #262626;
+    }
+
+    .feed {
+        padding-bottom: 60px;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .navbar {
+        height: 55px;
+    }
+
+    .nav-profile {
+        width: 27px;
+        height: 27px;
+    }
+
+    .stories {
+        gap: 15px;
+        padding: 12px;
+    }
+
+    .story-image {
+        width: 60px;
+        height: 60px;
+    }
+
+    .post-image {
+        aspect-ratio: 1 / 1;
+    }
+
+    .post-actions button {
+        font-size: 22px;
+    }
+
+}
